@@ -1,0 +1,28 @@
+{
+  "name": "@ai-native-solutions/fallclaimonboard-mcp",
+  "version": "1.0.0",
+  "description": "fallclaimonboard MCP server · stdio wrapper around @ai-native-solutions/fallclaimonboard-sdk",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "fallclaimonboard-mcp": "src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["fallclaimonboard", "mcp", "model-context-protocol", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallclaimonboard-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/fallclaimonboard-sdk": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
